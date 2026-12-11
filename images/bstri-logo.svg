@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <!-- Top text arc: spans 192 deg to 348 deg (well above the flanking figures) -->
+    <path id="topArc" d="M 50.5,222.6 A 204,204 0 0,1 449.5,222.6" fill="none" />
+
+    <!-- Gradients matching reference -->
+    <radialGradient id="blueCircleGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#1E54C0" />
+      <stop offset="70%" stop-color="#103B96" />
+      <stop offset="100%" stop-color="#09286E" />
+    </radialGradient>
+    <linearGradient id="orangeSwooshGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59B23" />
+      <stop offset="100%" stop-color="#DE6D12" />
+    </linearGradient>
+    <linearGradient id="maroonSwooshGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A0E2E" />
+      <stop offset="100%" stop-color="#7A1C56" />
+    </linearGradient>
+    <linearGradient id="leftFigGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#298BFF" />
+      <stop offset="100%" stop-color="#5643E6" />
+    </linearGradient>
+    <linearGradient id="rightFigGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#DE1B8C" />
+      <stop offset="100%" stop-color="#8B188A" />
+    </linearGradient>
+  </defs>
+
+  <!-- Transparent Background -->
+
+  <!-- Top Arched Text: BIHAR SCHEDULED TRIBES RESEARCH INSTITUTE -->
+  <text font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="16.5" fill="#111111" letter-spacing="0.8">
+    <textPath href="#topArc" xlink:href="#topArc" startOffset="50%" text-anchor="middle">BIHAR SCHEDULED TRIBES RESEARCH INSTITUTE</textPath>
+  </text>
+
+  <!-- Outer Dynamic Swooshes (Orange + Maroon/Purple) -->
+  <!-- Main orange crescent ring -->
+  <path d="M 250,82 A 183,183 0 1,0 250,448 A 183,183 0 1,0 250,82 Z M 250,104 A 161,161 0 1,1 250,426 A 161,161 0 1,1 250,104 Z" fill="url(#orangeSwooshGrad)" />
+
+  <!-- Top-Right Deep Maroon Accent Swoosh -->
+  <path d="M 272,83 A 184,184 0 0,1 430,248 L 410,252 A 163,163 0 0,0 272,102 Z" fill="url(#maroonSwooshGrad)" />
+
+  <!-- Bottom-Left Purple Accent Swoosh -->
+  <path d="M 85,342 A 186,186 0 0,0 218,443 L 222,424 A 165,165 0 0,1 102,332 Z" fill="#8C2370" />
+
+  <!-- Crisp White Separator Ring -->
+  <circle cx="250" cy="265" r="158" fill="#FFFFFF" />
+
+  <!-- Deep Royal Blue Inner Circle -->
+  <circle cx="250" cy="265" r="152" fill="url(#blueCircleGrad)" />
+
+  <!-- Subtle Inner Watermark Ring for Depth -->
+  <circle cx="250" cy="265" r="144" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2" />
+
+  <!-- CENTER DESIGN: Lush White Line-Art Bodhi Tree + Heritage Pedestal + Symmetrical Tribal Motifs -->
+  <g stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Main Trunk & Roots -->
+    <path d="M 250,316 L 250,204" stroke-width="5" />
+    <path d="M 245,316 Q 247,290 248,265" stroke-width="1.8" />
+    <path d="M 255,316 Q 253,290 252,265" stroke-width="1.8" />
+
+    <!-- Primary & Secondary Branches -->
+    <path d="M 250,278 C 228,264 210,248 196,220" stroke-width="3" />
+    <path d="M 250,278 C 272,264 290,248 304,220" stroke-width="3" />
+    <path d="M 250,252 C 232,238 218,218 212,190" stroke-width="2.6" />
+    <path d="M 250,252 C 268,238 282,218 288,190" stroke-width="2.6" />
+    <path d="M 250,228 C 240,210 236,190 238,170" stroke-width="2.2" />
+    <path d="M 250,228 C 260,210 264,190 262,170" stroke-width="2.2" />
+    <path d="M 220,254 C 204,252 192,246 184,236" stroke-width="2" />
+    <path d="M 280,254 C 296,252 308,246 316,236" stroke-width="2" />
+
+    <!-- Hanging Garlands / Mala on Left & Right of Trunk (matching reference) -->
+    <ellipse cx="235" cy="285" rx="7" ry="15" stroke-width="2.2" fill="#0F3B96" />
+    <ellipse cx="235" cy="285" rx="3.5" ry="10" stroke-width="1.4" />
+    <ellipse cx="265" cy="285" rx="7" ry="15" stroke-width="2.2" fill="#0F3B96" />
+    <ellipse cx="265" cy="285" rx="3.5" ry="10" stroke-width="1.4" />
+
+    <!-- Lush Symmetrical Bodhi Leaves (23 crisp pointed leaves) -->
+    <g stroke-width="2.2" fill="#103B96">
+      <!-- Top Crown -->
+      <path d="M 250,145 C 241,158 242,172 250,180 C 258,172 259,158 250,145 Z" />
+      <path d="M 233,154 C 224,162 224,176 232,182 C 241,178 242,164 233,154 Z" />
+      <path d="M 267,154 C 276,162 276,176 268,182 C 259,178 258,164 267,154 Z" />
+      <!-- Upper Tier -->
+      <path d="M 214,168 C 204,174 202,188 210,196 C 220,192 222,178 214,168 Z" />
+      <path d="M 286,168 C 296,174 298,188 290,196 C 280,192 278,178 286,168 Z" />
+      <path d="M 237,178 C 228,184 228,196 236,202 C 244,198 245,186 237,178 Z" />
+      <path d="M 263,178 C 272,184 272,196 264,202 C 256,198 255,186 263,178 Z" />
+      <!-- Mid Tier -->
+      <path d="M 194,190 C 183,194 180,208 188,216 C 199,213 202,200 194,190 Z" />
+      <path d="M 306,190 C 317,194 320,208 312,216 C 301,213 298,200 306,190 Z" />
+      <path d="M 218,198 C 208,203 207,216 215,222 C 225,218 226,206 218,198 Z" />
+      <path d="M 282,198 C 292,203 293,216 285,222 C 275,218 274,206 282,198 Z" />
+      <path d="M 239,205 C 231,211 231,222 239,227 C 246,223 246,212 239,205 Z" />
+      <path d="M 261,205 C 269,211 269,222 261,227 C 254,223 254,212 261,205 Z" />
+      <!-- Lower Tier -->
+      <path d="M 180,218 C 169,220 166,232 174,240 C 185,238 188,226 180,218 Z" />
+      <path d="M 320,218 C 331,220 334,232 326,240 C 315,238 312,226 320,218 Z" />
+      <path d="M 202,226 C 192,230 190,242 198,248 C 208,246 210,234 202,226 Z" />
+      <path d="M 298,226 C 308,230 310,242 302,248 C 292,246 290,234 298,226 Z" />
+      <path d="M 224,234 C 216,239 216,250 224,255 C 232,251 232,240 224,234 Z" />
+      <path d="M 276,234 C 284,239 284,250 276,255 C 268,251 268,240 276,234 Z" />
+      <!-- Outer Accent Leaves -->
+      <path d="M 178,246 C 168,248 166,258 174,264 C 183,262 185,252 178,246 Z" />
+      <path d="M 322,246 C 332,248 334,258 326,264 C 317,262 315,252 322,246 Z" />
+      <path d="M 204,254 C 195,258 194,268 202,273 C 210,270 211,260 204,254 Z" />
+      <path d="M 296,254 C 305,258 306,268 298,273 C 290,270 289,260 296,254 Z" />
+    </g>
+
+    <!-- Ornate Double-Bordered Heritage Pedestal Base -->
+    <rect x="210" y="317" width="80" height="36" rx="2" stroke-width="2.5" fill="#0D3488" />
+    <rect x="216" y="323" width="68" height="24" rx="1" stroke-width="1.8" />
+    <text x="250" y="340" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="14" fill="#FFFFFF" stroke="none" letter-spacing="2">BSTRI</text>
+
+    <!-- Flanking Traditional Geometric Heritage Motifs (clean, symmetrical, crisp) -->
+    <!-- Left Motif -->
+    <g transform="translate(178, 296)" stroke-width="2.4">
+      <rect x="-15" y="-15" width="30" height="30" rx="2" fill="#0F3B96" />
+      <path d="M 0,-11 L 11,0 L 0,11 L -11,0 Z" stroke-width="2" />
+      <circle cx="0" cy="0" r="3.5" fill="#FFFFFF" stroke="none" />
+      <line x1="-15" y1="0" x2="-11" y2="0" stroke-width="2" />
+      <line x1="11" y1="0" x2="15" y2="0" stroke-width="2" />
+      <line x1="0" y1="-15" x2="0" y2="-11" stroke-width="2" />
+      <line x1="0" y1="11" x2="0" y2="15" stroke-width="2" />
+    </g>
+    <!-- Right Motif -->
+    <g transform="translate(322, 296)" stroke-width="2.4">
+      <rect x="-15" y="-15" width="30" height="30" rx="2" fill="#0F3B96" />
+      <path d="M 0,-11 L 11,0 L 0,11 L -11,0 Z" stroke-width="2" />
+      <circle cx="0" cy="0" r="3.5" fill="#FFFFFF" stroke="none" />
+      <line x1="-15" y1="0" x2="-11" y2="0" stroke-width="2" />
+      <line x1="11" y1="0" x2="15" y2="0" stroke-width="2" />
+      <line x1="0" y1="-15" x2="0" y2="-11" stroke-width="2" />
+      <line x1="0" y1="11" x2="0" y2="15" stroke-width="2" />
+    </g>
+
+    <!-- Subtle Bottom Subtitle inside Blue Circle -->
+    <text x="250" y="378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="10.5" fill="#E6EEFF" stroke="none" letter-spacing="1.4">SC &amp; ST WELFARE DEPT. • PATNA</text>
+  </g>
+
+  <!-- Left Stylized Human Figure (Blue) -->
+  <g>
+    <circle cx="80" cy="268" r="14.5" fill="#298BFF" stroke="#FFFFFF" stroke-width="2.5" />
+    <path d="M 38,262 C 50,282 68,289 84,288 C 98,287 109,283 116,277 C 106,304 108,334 138,360 C 96,363 48,334 38,262 Z" fill="url(#leftFigGrad)" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" />
+  </g>
+
+  <!-- Right Stylized Human Figure (Magenta) -->
+  <g>
+    <path d="M 406,268 C 406,256 420,253 434,261 C 431,275 416,282 406,268 Z" fill="#DE1B8C" stroke="#FFFFFF" stroke-width="2.5" />
+    <path d="M 462,262 C 450,282 432,289 416,288 C 402,287 391,283 384,277 C 394,304 392,334 362,360 C 404,363 452,334 462,262 Z" fill="url(#rightFigGrad)" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" />
+  </g>
+
+  <!-- Bottom Open Book (curved 3D pages matching reference) -->
+  <g transform="translate(250, 434)">
+    <!-- Colored outer cover & layered pages -->
+    <path d="M 0,28 C -20,16 -40,12 -58,12 L -46,-14 C -30,-10 -14,-2 0,10 Z" fill="#E87D14" />
+    <path d="M 0,28 C 20,16 40,12 58,12 L 46,-14 C 30,-10 14,-2 0,10 Z" fill="#1898A8" />
+    <!-- Secondary page layer -->
+    <path d="M 0,24 C -18,12 -36,8 -52,7 L -42,-17 C -26,-13 -12,-5 0,7 Z" fill="#F6AA42" />
+    <path d="M 0,24 C 18,12 36,8 52,7 L 42,-17 C 26,-13 12,-5 0,7 Z" fill="#46C1CE" />
+    <!-- Top crisp white pages -->
+    <path d="M 0,20 C -16,8 -32,3 -46,2 L -36,-22 C -22,-18 -10,-9 0,3 Z" fill="#FFFFFF" stroke="#D5DCE6" stroke-width="1" />
+    <path d="M 0,20 C 16,8 32,3 46,2 L 36,-22 C 22,-18 10,-9 0,3 Z" fill="#F4F7FB" stroke="#D5DCE6" stroke-width="1" />
+    <!-- Center book spine -->
+    <line x1="0" y1="3" x2="0" y2="28" stroke="#8A4B16" stroke-width="2.2" stroke-linecap="round" />
+  </g>
+</svg>
