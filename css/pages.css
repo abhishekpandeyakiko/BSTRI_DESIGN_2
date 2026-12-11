@@ -94,3 +94,9 @@ label{font-weight:600;font-size:14px}
 .top-bar .lang-toggle button.active{background:#fff!important;color:#2d545e!important}
 .top-bar .lang-toggle button:hover{background:rgba(255,255,255,.25)!important}
 .top-bar .lang-toggle button.active:hover{background:#fff!important}
+
+/* Override .top-bar-right span{opacity:.5} which dimmed the language toggle */
+.top-bar-right span.lang-toggle{opacity:1!important;display:inline-flex!important;font-size:13px}
+.top-bar-right .lang-toggle button{color:#fff!important;opacity:1!important;font-size:13px;font-weight:700}
+.top-bar-right .lang-toggle button.active{color:#2d545e!important;background:#fff!important}
+.top-bar-right .lang-toggle button:not(.active){background:transparent!important}
