@@ -416,52 +416,48 @@ initRelated: function () {
      * Initialize Notice Board (Scroll & Toggle)
      */
     initNoticeBoard: function () {
+        const container = document.getElementById('noticeContainer');
         const noticeList = document.querySelector('.notice-list');
         const playBtn = document.getElementById('noticeControlBtn');
-        const icon = document.getElementById('noticeIcon');
 
-        if (noticeList) {
-            // Clone items for seamless loop if not already cloned (simple check)
-            if (!noticeList.getAttribute('data-cloned')) {
-                const listItems = noticeList.innerHTML;
-                noticeList.innerHTML = listItems + listItems;
-                noticeList.setAttribute('data-cloned', 'true');
+        if (!container || !noticeList) return;
+        if (this.noticeInterval) {
+            clearInterval(this.noticeInterval);
+            this.noticeInterval = null;
+        }
+
+        let userPaused = false;
+        let hoverPaused = false;
+
+        const step = () => {
+            if (userPaused || hoverPaused) return;
+            const maxScroll = container.scrollHeight - container.clientHeight;
+            if (maxScroll <= 0) return;
+
+            if (container.scrollTop >= maxScroll - 1) {
+                container.scrollTop = 0;
+            } else {
+                container.scrollTop += 1;
             }
-        }
+        };
 
-        const noticeHead = document.querySelector('.notice-header');
-        if (noticeList && noticeHead && !noticeHead.querySelector('.ctrl-bar')) {
-            const bar = document.createElement('div');
-            bar.className = 'ctrl-bar';
-            const item = () => (noticeList.querySelector('.notice-item') || {}).offsetHeight + 25 || 80;
-            const secPerPx = () => 20 / (noticeList.scrollHeight / 2);          // 20s = half the cloned list
-            bar.append(
-                this.makeBtn('fa-chevron-up', 'Previous', () => this.nudge(noticeList, -item() * secPerPx())),
-                this.makeBtn('fa-chevron-down', 'Next', () => this.nudge(noticeList, item() * secPerPx()))
-            );
-            const pb = document.getElementById('noticeControlBtn');
-            pb.parentNode.insertBefore(bar, pb);
-            bar.appendChild(pb);                                                  // order: prev, next, pause
-        }
+        this.noticeInterval = setInterval(step, 65);
 
-        if (playBtn && noticeList && icon) {
-            // Remove old onclick attribute to avoid dual triggers if any
-            playBtn.removeAttribute('onclick');
+        container.addEventListener('mouseenter', () => { hoverPaused = true; });
+        container.addEventListener('mouseleave', () => { hoverPaused = false; });
 
-            // Clean up old listeners (clone node trick or just re-assign)
+        if (playBtn) {
             const newBtn = playBtn.cloneNode(true);
             playBtn.parentNode.replaceChild(newBtn, playBtn);
+            const icon = newBtn.querySelector('i');
 
             newBtn.addEventListener('click', () => {
-                if (noticeList.classList.contains('paused')) {
-                    noticeList.classList.remove('paused');
-                    icon.classList.remove('fa-play');
-                    icon.classList.add('fa-pause');
-                } else {
-                    noticeList.classList.add('paused');
-                    icon.classList.remove('fa-pause');
-                    icon.classList.add('fa-play');
+                userPaused = !userPaused;
+                if (icon) {
+                    icon.classList.toggle('fa-pause', !userPaused);
+                    icon.classList.toggle('fa-play', userPaused);
                 }
+                newBtn.title = userPaused ? 'Play' : 'Pause';
             });
         }
     },
@@ -620,6 +616,10 @@ initRelated: function () {
         if (this.heroInterval) {
             clearInterval(this.heroInterval);
             this.heroInterval = null;
+        }
+        if (this.noticeInterval) {
+            clearInterval(this.noticeInterval);
+            this.noticeInterval = null;
         }
     }
 };

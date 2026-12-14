@@ -100,3 +100,20 @@ label{font-weight:600;font-size:14px}
 .top-bar-right .lang-toggle button{color:#fff!important;opacity:1!important;font-size:13px;font-weight:700}
 .top-bar-right .lang-toggle button.active{color:#2d545e!important;background:#fff!important}
 .top-bar-right .lang-toggle button:not(.active){background:transparent!important}
+
+/* About stat cards - more attractive (theme #2d545e), no upward hover */
+.about-stats .stat-card{position:relative;display:flex;align-items:center;gap:18px;padding:22px 56px 22px 22px;background:#fff;border:1px solid #e3ecee;border-left:4px solid #2d545e;border-radius:6px;box-shadow:0 4px 14px rgba(45,84,94,.08);text-decoration:none;overflow:hidden;transition:box-shadow .25s,background .25s,border-color .25s}
+.about-stats .stat-card::after{content:'';position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;background:rgba(45,84,94,.06);pointer-events:none}
+.about-stats .stat-icon{flex:0 0 54px;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#2d545e,#3a6b77);color:#fff;font-size:22px;box-shadow:0 4px 10px rgba(45,84,94,.3)}
+.about-stats .stat-card h3{margin:0 0 4px;font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:#1e3a42;letter-spacing:0}
+.about-stats .stat-card p{margin:0;font-size:13px;line-height:1.5;color:#5b6b70}
+.about-stats .stat-go{position:absolute;right:18px;top:50%;margin-top:-15px;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#eaf1f3;color:#2d545e;font-size:12px;transition:background .25s,color .25s}
+.about-stats .stat-card:hover{box-shadow:0 8px 22px rgba(45,84,94,.18);border-color:#2d545e}
+.about-stats .stat-card:hover .stat-go{background:#2d545e;color:#fff}
+.about-stats .stat-card.red{background:linear-gradient(135deg,#2d545e,#1e3a42);border-color:#1e3a42;border-left-color:#8fc1cc}
+.about-stats .stat-card.red::after{background:rgba(255,255,255,.07)}
+.about-stats .stat-card.red .stat-icon{background:#fff;color:#2d545e;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+.about-stats .stat-card.red h3{color:#fff}
+.about-stats .stat-card.red p{color:rgba(255,255,255,.85)}
+.about-stats .stat-card.red .stat-go{background:rgba(255,255,255,.18);color:#fff}
+.about-stats .stat-card.red:hover .stat-go{background:#fff;color:#2d545e}
