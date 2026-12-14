@@ -28,7 +28,7 @@ body {
     background-color: #fff;
     color: var(--text-dark);
     margin: 0;
-    overflow-x: hidden;
+    overflow-x: clip;
 }
 
 a {
@@ -3211,12 +3211,11 @@ ul {
         /* Allow height to grow */
         min-height: auto;
         /* Removed 100vh constraint */
-        overflow: visible;
+        overflow: hidden;
         display: block;
         /* Changed from flex to block to ensure normal flow */
         margin-bottom: 0;
-        padding-bottom: 20px;
-        /* Add some breathing room */
+        padding-bottom: 0;
     }
 
     .hero-slider-container {
