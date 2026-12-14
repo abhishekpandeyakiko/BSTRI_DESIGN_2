@@ -7,7 +7,7 @@
     /* Deep Teal Base */
     color: #fff;
     padding-top: 0;
-    font-family: 'Rubik', sans-serif;
+    font-family: 'Noto Sans', 'Noto Sans Devanagari', sans-serif;
 }
 
 .footer-top {
@@ -49,7 +49,7 @@
 
 .contact-item label {
     font-size: 0.9rem;
-    color: #a3c2c7;
+    color: #d2e3e6;
     font-weight: 500;
 }
 
@@ -129,7 +129,7 @@
 }
 
 .social-links-row span {
-    color: #a3c2c7;
+    color: #d2e3e6;
     font-size: 0.95rem;
 }
 
@@ -182,7 +182,7 @@
 }
 
 .footer-links a {
-    color: #a3c2c7;
+    color: #d2e3e6;
     text-decoration: none;
     font-size: 0.92rem;
     transition: 0.3s;
@@ -196,7 +196,7 @@
 
 /* Newsletter */
 .newsletter-col p {
-    color: #a3c2c7;
+    color: #d2e3e6;
 }
 
 /* Footer Logo Image */
@@ -260,7 +260,7 @@
 
 .checkbox-group label {
     font-size: 0.85rem;
-    color: #a3c2c7;
+    color: #d2e3e6;
     line-height: 1.4;
 }
 
@@ -294,7 +294,7 @@
 }
 
 .footer-bottom p {
-    color: #8daeb3;
+    color: #c6dadd;
     font-size: 0.9rem;
     margin: 0;
 }
@@ -324,7 +324,7 @@
 .footer-subscribe label {
     display: block;
     font-size: 0.9rem;
-    color: #a3c2c7;
+    color: #d2e3e6;
     font-weight: 500;
     margin-bottom: 6px;
 }
@@ -339,7 +339,7 @@
 }
 
 .footer-subscribe input::placeholder {
-    color: #8daeb3;
+    color: #c6dadd;
 }
 
 .footer-subscribe button {
@@ -390,7 +390,7 @@
 }
 
 .footer-stats .sep {
-    color: rgba(255, 255, 255, 0.55);
+    color: #c6dadd;
     opacity: 1;
 }
 

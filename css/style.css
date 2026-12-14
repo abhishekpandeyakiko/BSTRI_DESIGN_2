@@ -10,7 +10,7 @@
     --text-light: #fff;
     --bg-light: #f8f9fa;
     --bg-dark: #1a1a1a;
-    --font-primary: 'Rubik', sans-serif;
+    --font-primary: 'Noto Sans', 'Noto Sans Devanagari', sans-serif;
     --header-height: 100px;
     --topbar-height: 46px;
     --logo-width: 270px;
@@ -136,7 +136,7 @@ ul {
     line-height: 1.2;
     margin-bottom: 2.5rem;
     text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
-    font-family: serif;
+    font-family: 'Playfair Display', serif;
     /* Making it more "University" like */
 }
 
@@ -1145,7 +1145,7 @@ ul {
 }
 
 .sec-header-dark .sub-title {
-    color: var(--primary-red);
+    color: #8cc5d1;
     font-size: 0.9rem;
     font-weight: 700;
     margin-bottom: 15px;
@@ -1499,7 +1499,7 @@ ul {
     position: relative;
     padding: 50px 0;
     min-height: 700px;
-    background-color: #fdfdfd;
+    background-color: #00152e;
     overflow: hidden;
     background-image: url('../images/829447391_2295448017943044_6722766784286969473_n.jpg');
     background-size: cover;
@@ -1853,7 +1853,7 @@ ul {
 
 .n-head {
     font-size: 0.85rem;
-    font-weight: 600;
+    font-weight: 500;
     color: #1e293b;
     margin: 0;
     line-height: 1.4;
@@ -1890,13 +1890,13 @@ ul {
     justify-content: space-between;
     align-items: center;
     font-size: 0.7rem;
-    color: #aaa;
+    color: #475569;
     text-transform: uppercase;
 }
 
 .n-ref i {
     font-size: 1rem;
-    color: #ccc;
+    color: #475569;
     cursor: pointer;
 }
 
@@ -2099,7 +2099,7 @@ ul {
 
 .ev-loc {
     font-size: 0.8rem;
-    color: #777;
+    color: #555555;
     font-weight: 500;
 }
 
@@ -2519,7 +2519,7 @@ ul {
 }
 
 .blog-meta i {
-    color: #aaa;
+    color: #64748b;
 }
 
 .blog-title {
@@ -2753,7 +2753,7 @@ ul {
 
 .fb-author span {
     font-size: 0.9rem;
-    color: #888;
+    color: #555555;
     font-weight: 500;
 }
 
@@ -3676,7 +3676,7 @@ ul {
 .gallery-follow-section {
     background-color: #f8fafc;
     color: #0f172a;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Noto Sans', 'Noto Sans Devanagari', sans-serif;
     padding: 40px 0;
     -webkit-font-smoothing: antialiased;
 }
@@ -3726,7 +3726,7 @@ ul {
 }
 
 .gf-title {
-    font-family: 'Noto Serif', serif;
+    font-family: 'Playfair Display', serif;
     font-size: 1.875rem;
     line-height: 2.25rem;
     font-weight: 700;
@@ -3830,7 +3830,7 @@ ul {
     margin: 0;
     font-size: 0.75rem;
     line-height: 1rem;
-    font-weight: 700;
+    font-weight: 600;
     color: #1e293b;
     transition: color 0.2s ease;
 }
@@ -3868,7 +3868,7 @@ ul {
 }
 
 .gf-side-title {
-    font-family: 'Noto Serif', serif;
+    font-family: 'Playfair Display', serif;
     font-size: 1.25rem;
     line-height: 1.75rem;
     font-weight: 700;
@@ -3925,24 +3925,24 @@ ul {
 .gf-soc-fb {
     background-color: rgba(239, 246, 255, 0.7);
     border-color: rgba(191, 219, 254, 0.7);
-    color: #1877f2;
+    color: #0d5ec7;
 }
 
 .gf-soc-fb:hover {
-    background-color: #1877f2;
-    border-color: #1877f2;
+    background-color: #0d5ec7;
+    border-color: #0d5ec7;
     color: #ffffff;
 }
 
 .gf-soc-ig {
     background-color: rgba(253, 242, 248, 0.7);
     border-color: rgba(251, 207, 232, 0.7);
-    color: #e4405f;
+    color: #b3173b;
 }
 
 .gf-soc-ig:hover {
-    background-color: #e4405f;
-    border-color: #e4405f;
+    background-color: #b3173b;
+    border-color: #b3173b;
     color: #ffffff;
 }
 
@@ -3964,12 +3964,12 @@ ul {
 .gallery-follow-section h3,
 .gallery-follow-section label,
 .gallery-follow-section strong {
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Noto Sans', 'Noto Sans Devanagari', sans-serif;
 }
 
 .gf-title,
 .gf-side-title {
-    font-family: 'Noto Serif', serif;
+    font-family: 'Playfair Display', serif;
 }
 
 .gf-updates-header {
@@ -4092,7 +4092,7 @@ ul {
 }
 
 .gf-tl-fb .gf-tl-label {
-    color: #1877f2;
+    color: #0d5ec7;
 }
 
 .gf-tl-ig .gf-tl-dot {
@@ -4100,7 +4100,7 @@ ul {
 }
 
 .gf-tl-ig .gf-tl-label {
-    color: #e4405f;
+    color: #b3173b;
 }
 
 .gf-tl-yt .gf-tl-dot {
@@ -4141,4 +4141,22 @@ ul {
     .gf-social-grid {
         grid-template-columns: 1fr;
     }
+}
+
+/* Single font family across the project */
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+/* Headings use Playfair Display; body/inner text uses Noto Sans */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Playfair Display', serif;
 }

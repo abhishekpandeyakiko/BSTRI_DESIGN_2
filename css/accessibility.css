@@ -33,7 +33,7 @@
   width: min(380px, 100vw);
   background: var(--a11y-grey);
   color: var(--a11y-ink);
-  font-family: 'Noto Sans', system-ui, sans-serif;
+  font-family: 'Noto Sans', 'Noto Sans Devanagari', sans-serif;
   box-shadow: -8px 0 28px rgba(22, 47, 106, .3)
 }
 
