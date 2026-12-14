@@ -838,9 +838,9 @@ ul {
 
 .section-subheading {
     font-size: 0.85rem;
-    font-weight: 800;
+    font-weight: 700;
     color: var(--primary-red);
-    margin-bottom: 10px;
+    margin-bottom: 6px;
     letter-spacing: 1.5px;
     text-transform: uppercase;
     display: flex;
@@ -852,7 +852,7 @@ ul {
     font-size: 1.8rem;
     font-weight: 800;
     margin-bottom: 20px;
-    color: #222;
+    color: var(--primary-red);
     font-family: 'Playfair Display', serif;
 }
 
@@ -867,11 +867,11 @@ ul {
 /* Tabs Container (New beautification) */
 .tab-section {
     background: #fff;
-    padding: 25px;
-    border-radius: 16px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.03);
+    padding: 22px 24px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.07);
     margin-bottom: 30px;
-    border: 1px solid rgba(0, 0, 0, 0.02);
+    border: 1px solid #d7e0e3;
 }
 
 .about-tabs {
@@ -885,12 +885,11 @@ ul {
 }
 
 .tab-btn {
-    background: #f4f4f4;
-    /* Light gray default */
-    border: none;
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
     font-size: 0.9rem;
     font-weight: 600;
-    color: #555;
+    color: #475569;
     cursor: pointer;
     padding: 8px 20px;
     border-radius: 30px;
@@ -906,6 +905,7 @@ ul {
 
 .tab-btn.active {
     background: var(--primary-red);
+    border-color: var(--primary-red);
     color: white;
     box-shadow: 0 4px 10px rgba(45, 84, 94, 0.3);
 }
@@ -958,7 +958,7 @@ ul {
 
 .about-list li {
     font-size: 0.9rem;
-    font-weight: 600;
+    font-weight: 500;
     color: #333;
     display: flex;
     align-items: center;
@@ -1008,8 +1008,9 @@ ul {
     min-width: 250px;
     background: white;
     padding: 30px 25px;
-    border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    border-radius: 10px;
+    border: 1px solid #d7e0e3;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.07);
     display: flex;
     flex-direction: row;
     /* Horizontal layout like reference */
@@ -1020,6 +1021,7 @@ ul {
 
 .stat-card.red {
     background: var(--primary-red);
+    border-color: var(--primary-red);
     color: white;
 }
 
@@ -1027,7 +1029,7 @@ ul {
 
 .stat-icon {
     font-size: 2.5rem;
-    color: #002147;
+    color: var(--primary-red);
     min-width: 50px;
     text-align: center;
     margin-bottom: 0;
@@ -1994,14 +1996,13 @@ ul {
     color: #333;
     font-weight: 600;
     text-decoration: none;
-    border-bottom: 1px solid #333;
+    border-bottom: none;
     padding-bottom: 2px;
     transition: 0.3s;
 }
 
 .view-events-link:hover {
     color: var(--primary-red);
-    border-color: var(--primary-red);
 }
 
 .view-events-link i {
