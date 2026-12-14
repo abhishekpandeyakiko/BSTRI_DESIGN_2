@@ -1972,13 +1972,12 @@ ul {
 }
 
 .events-badge {
-    color: #1f3c30;
-    /* Dark Green */
+    color: var(--primary-red);
     font-size: 0.85rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1px;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
     display: flex;
     align-items: center;
     gap: 8px;
@@ -1987,9 +1986,9 @@ ul {
 .events-main-title {
     font-family: 'Playfair Display', serif;
     font-size: 2rem;
-    color: #1c1c1c;
+    color: var(--primary-red);
     margin: 0;
-    line-height: 1.1;
+    line-height: 1.15;
 }
 
 .view-events-link {
@@ -2022,27 +2021,24 @@ ul {
 .events-list-col {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 10px;
     /* Reduced gap */
 }
 
 .event-card-small {
     background: #fff;
-    border-radius: 12px;
-    /* Slightly reduced radius */
-    padding: 15px;
-    /* Reduced padding from 20px */
+    border-radius: 10px;
+    padding: 14px;
     display: flex;
-    gap: 20px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.03);
-    transition: 0.3s;
-    border: 1px solid transparent;
+    gap: 18px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    transition: box-shadow 0.25s ease, border-color 0.25s ease;
+    border: 1px solid #d7e0e3;
 }
 
 .event-card-small:hover {
-
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-    border-color: #eee;
+    box-shadow: 0 8px 24px rgba(45, 84, 94, 0.14);
+    border-color: var(--primary-red);
 }
 
 .ev-small-img {
@@ -2084,18 +2080,17 @@ ul {
 
 .ev-meta i {
     margin-right: 5px;
-    color: #aaa;
+    color: var(--primary-red);
 }
 
 .ev-title {
-    font-size: 1.05rem;
-    /* Reduced from 1.2rem */
+    font-size: 1.02rem;
     font-weight: 700;
-    color: #d4af37;
-    /* Gold/Mustard tone from screenshot */
-    margin-bottom: 8px;
-    line-height: 1.3;
+    color: #1e293b;
+    margin-bottom: 6px;
+    line-height: 1.35;
     font-family: 'Playfair Display', serif;
+    transition: color 0.2s ease;
 }
 
 .event-card-small:hover .ev-title {
@@ -2117,11 +2112,11 @@ ul {
 .event-card-large {
     height: 100%;
     min-height: 380px;
-    /* Reduced from 480px to match new list height */
-    border-radius: 16px;
+    border-radius: 10px;
     overflow: hidden;
     position: relative;
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    border: 1px solid #d7e0e3;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.12);
 }
 
 .ev-large-bg {
@@ -2154,15 +2149,15 @@ ul {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    width: 80px;
-    height: 80px;
+    width: 72px;
+    height: 72px;
     border-radius: 50%;
-    background: white;
+    background: #fff;
     border: none;
-    font-size: 1.8rem;
-    color: #222;
+    font-size: 1.6rem;
+    color: var(--primary-red);
     cursor: pointer;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -2171,8 +2166,9 @@ ul {
 }
 
 .ev-play-btn:hover {
-    transform: translate(-50%, -50%) scale(1.1);
-    color: var(--primary-red);
+    transform: translate(-50%, -50%) scale(1.08);
+    background: var(--primary-red);
+    color: #fff;
 }
 
 .ev-large-info {
