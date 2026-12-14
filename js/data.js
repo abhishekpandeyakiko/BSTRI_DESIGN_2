@@ -41,6 +41,7 @@ window.BSTRI_DATA = {
     ['hyperlinking','Hyperlinking Policy','Policies','hyperlinking links'],
     ['terms','Terms of Use','Policies','terms'],
     ['accessibility-statement','Accessibility Statement','Policies','accessibility GIGW WCAG'],
+    ['screen-reader-access','Screen Reader Access','Policies','screen reader NVDA JAWS accessibility'],
     ['disclaimer','Disclaimer','Policies','disclaimer'],
     ['help','Help','Policies','help']
   ]

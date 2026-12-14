@@ -109,7 +109,7 @@ window.PageLogic = (function () {
     'About BSTRI': 'बी.एस.टी.आर.आई. के बारे में', 'Vision & Mission': 'दृष्टि एवं लक्ष्य', 'Organisational Structure': 'संगठनात्मक संरचना', 'Director History': 'निदेशक इतिहास', 'Staff Directory': 'कर्मचारी निर्देशिका',
     'Research Programmes': 'शोध कार्यक्रम', 'Training Programmes': 'प्रशिक्षण कार्यक्रम', 'Achievements': 'उपलब्धियाँ', "What's New": 'नया क्या है', 'Student Corner': 'छात्र कोना',
     'Notices & Circulars': 'सूचनाएँ एवं परिपत्र', 'Notices': 'सूचनाएँ', 'Tenders': 'निविदाएँ', 'Notice Archive': 'सूचना संग्रह', 'Publications & Reports': 'प्रकाशन एवं रिपोर्ट', 'Publications': 'प्रकाशन', 'Research Material': 'शोध सामग्री', 'Document Repository': 'दस्तावेज़ भंडार',
-    'Photo Gallery': 'फोटो गैलरी', 'Video Gallery': 'वीडियो गैलरी', 'Contact Us': 'संपर्क करें', 'Feedback': 'प्रतिक्रिया', 'Important Links': 'महत्वपूर्ण लिंक', 'Related Websites': 'संबंधित वेबसाइट', 'Web Information Manager': 'वेब सूचना प्रबंधक', 'Sitemap': 'साइटमैप',
+    'Photo Gallery': 'फोटो गैलरी', 'Video Gallery': 'वीडियो गैलरी', 'Contact Us': 'संपर्क करें', 'Feedback': 'प्रतिक्रिया', 'Important Links': 'महत्वपूर्ण लिंक', 'Related Websites': 'संबंधित वेबसाइट', 'Skip to main content': 'मुख्य सामग्री पर जाएं', 'Screen Reader': 'स्क्रीन रीडर', 'Web Information Manager': 'वेब सूचना प्रबंधक', 'Sitemap': 'साइटमैप',
     'Privacy Policy': 'गोपनीयता नीति', 'Copyright Policy': 'कॉपीराइट नीति', 'Hyperlinking Policy': 'हाइपरलिंकिंग नीति', 'Terms of Use': 'उपयोग की शर्तें', 'Accessibility Statement': 'सुगम्यता वक्तव्य', 'Disclaimer': 'अस्वीकरण', 'Help': 'सहायता' };
 
   function applyLang(lang) {

@@ -24,8 +24,18 @@ const app = {
         // Initialize interactive elements after loading
         this.setupHeaderInteractions();
         if (window.A11y) window.A11y.apply();
-        const sk = document.querySelector('.skip-link');
-        if (sk) sk.addEventListener('click', e => { e.preventDefault(); this.container.focus(); this.container.scrollIntoView(); });
+        const sk = document.querySelectorAll('.skip-link, .skip-main');
+        sk.forEach(s => s.addEventListener('click', e => {
+            e.preventDefault();
+            // Home: skip past the slider; inner pages: skip past the breadcrumb/title banner
+            const hero = this.container.querySelector('.hero-section');
+            const target = (hero && hero.nextElementSibling) || this.container.querySelector('.page-body') || this.container;
+            this.container.focus({ preventScroll: true });
+            const hdr = document.getElementById('header-container');
+            const tb = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--topbar-height')) || 0;
+            const offset = hdr ? hdr.offsetHeight - tb : 0; // sticky header height once the top bar has scrolled away
+            window.scrollTo({ top: Math.max(0, target.getBoundingClientRect().top + window.scrollY - offset), behavior: 'auto' });
+        }));
     },
 
     /**
